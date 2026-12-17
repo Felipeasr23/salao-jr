@@ -4,9 +4,23 @@ Sistema web desenvolvido para a barbearia Salão JR, com o objetivo de facilitar
 
 O projeto conta com um site público, onde os clientes podem conhecer os serviços e realizar agendamentos, e um painel administrativo para gerenciar os horários, serviços e administradores.
 
-## 📸 Demonstração
+## Demonstração
 
-_Em breve: imagens do site, da página de agendamento e do painel administrativo._
+### Site público
+
+<p align="center">
+  <img src="docs/screenshots/home.png" width="400">
+  <img src="docs/screenshots/agendamento.png" width="400">
+</p>
+
+### Painel administrativo
+
+<p align="center">
+  <img src="docs/screenshots/painel-admin.png" width="400">
+  <img src="docs/screenshots/admin-agendamentos.png" width="400">
+  <img src="docs/screenshots/admin-servicos.png" width="400">
+  <img src="docs/screenshots/admin-administradores.png" width="400">
+</p>
 
 ## 🚀 Funcionalidades
 
