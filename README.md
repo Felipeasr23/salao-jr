@@ -10,7 +10,7 @@ O projeto conta com um site público, onde os clientes podem conhecer os serviç
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="400">
-  <img src="docs/screenshots/agendamento.png" width="400">
+  <img src="docs/screenshots/agen.png" width="400">
 </p>
 
 ### Painel administrativo
