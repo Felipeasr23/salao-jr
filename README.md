@@ -16,10 +16,10 @@ O projeto conta com um site público, onde os clientes podem conhecer os serviç
 ### Painel administrativo
 
 <p align="center">
-  <img src="docs/screenshots/painel-admin.png" width="400">
-  <img src="docs/screenshots/admin-agendamentos.png" width="400">
-  <img src="docs/screenshots/admin-servicos.png" width="400">
-  <img src="docs/screenshots/admin-administradores.png" width="400">
+  <img src="docs/screenshots/adm-painel.png" width="400">
+  <img src="docs/screenshots/adm-agen.png" width="400">
+  <img src="docs/screenshots/adm-services.png" width="400">
+  <img src="docs/screenshots/adm-adm.png" width="400">
 </p>
 
 ## 🚀 Funcionalidades
